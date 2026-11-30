@@ -896,6 +896,14 @@
       "date": "2026-11-30",
       "uploader": "u-3dde5fsxmwqj0g2f",
       "cat": "写真"
+    },
+    {
+      "id": "mx2w6fejzpxjv",
+      "title": "小熊",
+      "file": "media/albums/mx2w6feif0zs2-image_1796020339678.jpg",
+      "date": "2026-11-30",
+      "uploader": "u-3dde5fsxmwqj0g2f",
+      "cat": "写真"
     }
   ],
   "stickers": [
@@ -2463,5 +2471,5 @@
     "写真",
     "水友"
   ],
-  "rev": 266
+  "rev": 267
 }
